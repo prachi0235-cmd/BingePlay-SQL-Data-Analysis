@@ -91,7 +91,7 @@ The project also helped me understand how SQL can go beyond simply retrieving da
 Overall, BingePlay strengthened my practical SQL and data analytics skills and gave me hands-on experience in approaching data from a business problem-solving perspective.
 
 
-##👩‍💻 About Me
+👩‍💻 About Me
 Hi! I'm Prachi Raghuwanshi, an aspiring Data Analyst currently learning SQL, Python, Power BI, Excel, and Data Analytics through hands-on projects.
 
 I enjoy solving real-world business problems using data and continuously improving my analytical skills.
